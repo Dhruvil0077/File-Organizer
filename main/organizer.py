@@ -34,4 +34,5 @@ def organize_folder(path):
                 print(f"Moved {file} to {folder}")
                 break
 
+# Calling the function
 organize_folder(DOWNLOAD_PATH)
